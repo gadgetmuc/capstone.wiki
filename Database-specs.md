@@ -1,11 +1,12 @@
- |Tables_in_shoppinglist|
+## Overview
+|Tables_in_shoppinglist|
 |-----------------------------|
 |articles|                    
 |doctrine_migration_versions| 
 |shopping_lists|              
 |user_data|                   
 
-mysql> describe user_data;
+## user_data table
 | Field    | Type        | Null | Key | Default | Extra          |
 |----------|-------------|------|-----|---------|----------------|
 | userid   | int(11)     | NO   | PRI | NULL    | auto_increment |
@@ -13,7 +14,7 @@ mysql> describe user_data;
 | email    | varchar(50) | NO   |     | NULL    |                |
 | password | varchar(50) | NO   |     | NULL    |                |
 
-mysql> describe shopping_lists;
+## shopping_lists table
 | Field           | Type         | Null | Key | Default | Extra          |
 |-----------------|--------------|------|-----|---------|----------------|
 | shoppinglistid  | int(11)      | NO   | PRI | NULL    | auto_increment |
@@ -22,7 +23,7 @@ mysql> describe shopping_lists;
 | readpermission  | varchar(255) | NO   |     | NULL    |                |
 | userid          | int(11)      | NO   |     | NULL    |                |
 
-mysql> describe articles;
+## articles tables
 | Field              | Type         | Null | Key | Default | Extra          |
 |--------------------|--------------|------|-----|---------|----------------|
 | articleid          | int(11)      | NO   | PRI | NULL    | auto_increment |
