@@ -31,8 +31,8 @@
 | Field              | Type         | Null | Key | Default | Extra          |
 |--------------------|--------------|------|-----|---------|----------------|
 | id                 | integer      | NO   | PRI | NULL    | auto_increment |
-| articleid          | integer      | NO   |     | NULL    |                |
 | articledescription | string       | NO   |     | NULL    |                |
 | price              | integer      | NO   |     | NULL    |                |
 | storageplace       | string       | NO   |     | NULL    |                |
 | articlecategory    | string       | NO   |     | NULL    |                |
+| articleid          | integer      | NO   |     | NULL    |                |
