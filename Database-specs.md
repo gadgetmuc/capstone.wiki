@@ -9,25 +9,30 @@
 ## user_data table
 | Field    | Type        | Null | Key | Default | Extra          |
 |----------|-------------|------|-----|---------|----------------|
-| userid   | int(11)     | NO   | PRI | NULL    | auto_increment |
-| username | varchar(30) | NO   |     | NULL    |                |
-| email    | varchar(50) | NO   |     | NULL    |                |
-| password | varchar(50) | NO   |     | NULL    |                |
+| id       | int(11)     | NO   | PRI | NULL    | auto_increment |
+| username | string      | NO   |     | NULL    |                |
+| email    | string      | NO   |     | NULL    |                |
+| password | string      | NO   |     | NULL    |                |
+| list_id  | integer     | NO   |     | NULL    |                |
+
 
 ## shopping_lists table
 | Field           | Type         | Null | Key | Default | Extra          |
 |-----------------|--------------|------|-----|---------|----------------|
-| shoppinglistid  | int(11)      | NO   | PRI | NULL    | auto_increment |
-| articlelist     | mediumtext   | YES  |     | NULL    |                |
-| writepermission | varchar(255) | YES  |     | NULL    |                |
-| readpermission  | varchar(255) | NO   |     | NULL    |                |
-| userid          | int(11)      | NO   |     | NULL    |                |
+| id              | integer      | NO   | PRI | NULL    | auto_increment |
+| listname        | string       | NO   |     | NULL    |                |
+| shoppinglistid  | integer      | NO   |     | NULL    |                |
+| amount          | integer      | NO   |     | NULL    |                |
+| article_id      | integer      | NO   |     | NULL    |                |
+| user_id         | integer      | NO   |     | NULL    |                |
+
 
 ## articles tables
 | Field              | Type         | Null | Key | Default | Extra          |
 |--------------------|--------------|------|-----|---------|----------------|
-| articleid          | int(11)      | NO   | PRI | NULL    | auto_increment |
-| articledescription | varchar(255) | NO   |     | NULL    |                |
-| price              | int(11)      | NO   |     | NULL    |                |
-| storageplace       | varchar(10)  | NO   |     | NULL    |                |
-| articlecategory    | varchar(255) | NO   |     | NULL    |                |
+| id                 | integer      | NO   | PRI | NULL    | auto_increment |
+| articleid          | integer      | NO   |     | NULL    |                |
+| articledescription | string       | NO   |     | NULL    |                |
+| price              | integer      | NO   |     | NULL    |                |
+| storageplace       | string       | NO   |     | NULL    |                |
+| articlecategory    | string       | NO   |     | NULL    |                |
