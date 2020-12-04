@@ -1,1 +1,1 @@
-Welcome to the capstone wiki!
+PLEASE SEE DATABASE SPECS FOR DATABASE SPECS!
